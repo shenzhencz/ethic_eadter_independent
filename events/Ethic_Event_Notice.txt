@@ -1,0 +1,40 @@
+namespace=ethic_event_notice
+event = {
+    id = ethic_event_notice.0
+    title= ethic_event_notice.0.name
+    desc= ethic_event_notice.0.desc
+    picture = GFX_author_icon
+    is_triggered_only = yes
+    trigger = {
+        not = {has_global_flag = notice_given}
+    }
+    option = {
+        name = ethic_event_notice.0.a
+        hidden_effect = {
+            set_global_flag = notice_given
+            set_global_flag = starting
+        }
+    }
+    option = {
+        name = ethic_event_notice.0.c
+        custom_tooltip = ethic_event_notice.0.c.news.tooltip
+        hidden_effect = {
+            country_event = {
+                id = ethic_event_notice.2
+            }
+        }
+    }
+}
+country_event = {
+    id = ethic_event_notice.2
+    title = ethic_event_notice.2.name
+    desc = ethic_event_notice.2.desc
+    picture = GFX_author_icon
+    is_triggered_only = yes
+    option = {
+        name = ethic_event_notice.2.a
+        hidden_effect = {
+            country_event = { id = ethic_event_notice.0 }
+        }
+    }
+}

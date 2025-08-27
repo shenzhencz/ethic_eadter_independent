@@ -1,0 +1,21 @@
+eth_notice = {
+    length = 1
+    icon = "GFX_edict_type_policy"#"GFX_edict_setup_menu"
+    effect = {
+        hidden_effect = {
+            remove_global_flag = notice_given
+            country_event = {
+                id = ethic_event_notice.0
+            }
+        }
+    }
+    potential = { is_ai = no }
+    ai_weight = { weight = 0 }
+}
+eth_notice2 = {
+    length = 1
+    icon = "GFX_edict_type_policy"#"GFX_edict_setup_menu"
+    effect = { hidden_effect = { country_event = { id = ethic_easter.9 } } }
+    potential = { is_ai = no is_ironman = no}
+    ai_weight = { weight = 0 }
+}
